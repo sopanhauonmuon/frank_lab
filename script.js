@@ -9,7 +9,7 @@ let particleArray = [];
 let mouse = {
     x: null,
     y: null,
-    radius: 100
+    radius: 20
 }
 
 window.addEventListener('mousemove', function(event){
